@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# INRIA dataset (~970 MB when extracted; see README for download instructions)
+dataset/INRIADATA/
+dataset/*.tar
+dataset/*.zip
+
+# Run artifacts
+dataset/output/
+features/*.npy
+models/*.pkl
+docs/roc_curves/*.png
+reports/*.json
+reports/*.csv
+
+# Keep directory skeletons tracked
+!dataset/.gitkeep
+!features/.gitkeep
+!models/.gitkeep
+!docs/screenshots/.gitkeep
+!docs/roc_curves/.gitkeep
+!reports/.gitkeep
